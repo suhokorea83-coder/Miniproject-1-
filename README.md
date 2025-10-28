@@ -1,1 +1,1 @@
-#mini project-1
+#miniproject
